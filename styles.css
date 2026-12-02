@@ -131,3 +131,86 @@
     box-sizing: border-box;
   }
 }
+
+/* UPI Payment Section */
+.payment-section {
+  padding: 70px 24px;
+  background: #101d2b;
+  text-align: center;
+}
+
+.payment-card {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 42px 30px;
+  background: #f5f0e6;
+  color: #172536;
+  border: 1px solid #c5a46d;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.payment-card .section-kicker {
+  color: #98743d;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.payment-card h2 {
+  margin: 16px 0;
+  color: #172536;
+}
+
+.payment-description,
+.payment-instructions {
+  line-height: 1.7;
+  color: #46515d;
+}
+
+.payment-qr {
+  width: 100%;
+  max-width: 300px;
+  margin: 28px auto 18px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #d8c9aa;
+  border-radius: 14px;
+}
+
+.payment-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.payment-card h3 {
+  margin: 12px 0;
+  color: #98743d;
+  font-size: 32px;
+}
+
+.payment-instructions {
+  margin: 12px auto 24px;
+  max-width: 390px;
+}
+
+.payment-card .button {
+  display: inline-block;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .payment-section {
+    padding: 48px 16px;
+  }
+
+  .payment-card {
+    padding: 30px 20px;
+  }
+
+  .payment-qr {
+    max-width: 260px;
+  }
+}
